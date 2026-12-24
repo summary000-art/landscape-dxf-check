@@ -1,0 +1,5 @@
+__pycache__/
+*.[dD][wW][gG]
+*.[dD][xX][fF]
+*.pdf
+.env
